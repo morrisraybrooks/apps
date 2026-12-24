@@ -1,0 +1,91 @@
+# Two-Part Cup — v7
+
+The two-part line: a horseshoe **shell** that seals on the labia majora, and an
+**interchangeable clitoral insert** that drops through a bore at the front apex.
+Two separate vacuum zones, each with its own port.
+
+This is **not** a replacement for [`v6`](../v6/), which is one piece with the
+silicone seal and vent flaps moulded on. v6 is further along on sealing and
+safety. v7 is the two-part architecture, where the clitoral part can be swapped
+without remaking the shell.
+
+![Hero render](renders/render_hero.png)
+
+| Top | Side | Underside |
+|---|---|---|
+| ![Top](renders/render_top.png) | ![Side](renders/render_side.png) | ![Underside](renders/render_under.png) |
+
+| Clear acrylic | Section | Corona insert |
+|---|---|---|
+| ![Clear](renders/render_clear.png) | ![Section](renders/render_section.png) | ![Glans](renders/render_glans.png) |
+
+Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
+
+## What is different from v6
+
+- **Two parts, not one.** The shell and the clitoral insert are separate solids.
+- **Interchangeable inserts.** Both are built every time and share one bore,
+  seat and collar, so swapping is a visibility toggle, not a rebuild:
+  - `Cylinder` — plain tube, domed top.
+  - `Chamber` — glans form: shaft, sulcus, corona ring, tapered tip.
+- **Rim height curve.** The sealing rim no longer has to lie in a flat plane.
+  It can drop at the rear and rise at the apex to follow the body.
+- **A seal measurement.** `anatomy.py` builds a soft-tissue reference and the
+  sidebar reports the gap under the rim on every rebuild.
+- **Explicit vertex maths.** Both parts are swept or revolved from computed
+  vertex lists and checked for non-manifold edges on every build.
+
+## Numbers
+
+| | |
+|---|---|
+| Shell | 120.2 × 147.4 × 55.8 mm (4.73 × 5.80 × 2.20 in), 99.5 cm³ of material |
+| Corona chamber insert | 38.0 × 38.0 × 75.8 mm, 20.3 cm³ |
+| Plain cylinder insert | 30.0 × 30.0 × 61.8 mm, 12.8 cm³ |
+| Rear gap between leg tips | 47.6 mm (1.88 in) at 11° leg swing |
+| Shell wall | 3.5 mm |
+| Bore / seat | 25.4 mm outside, 20.0 mm clear bore |
+| Corona | 38 mm at the ring, 30 mm shaft, ridge at 0.22 of the height |
+| Watertight | Shell, Cylinder and Chamber all pass, 0 non-manifold edges |
+
+## Known gaps — v7 is behind v6 here
+
+- **No ports yet.** Both zones need a port and a hose. Not modelled.
+- **No vents or flaps.**
+- **No silicone seal.** Rigid rim only; v6 has a moulded silicone lip.
+- **No skin-safety edge check** of the kind v6 carries.
+- **Seal gap is poor at the default flat rim**: mean 1.83 mm, worst 6.23 mm,
+  with the rim off the tissue along 72% of its length. The rim height curve
+  brings that to mean 0.71 mm and 28% but is left at zero by default.
+- **The tissue reference is invented.** Its dimensions are assumptions, not
+  measurements, so the seal figure is a comparison tool, not an absolute.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `two_part_cup.blend` | Blender scene with the "Vacuum Cup" sidebar |
+| `scripts/vacuum_cup.py` | Geometry engine: shell, both inserts, collar, bore |
+| `scripts/vacuum_cup_panel.py` | Sidebar add-on: sliders, insert selector, readout |
+| `scripts/anatomy.py` | Soft-tissue reference used for the seal measurement |
+| `stl/Shell.stl` | Horseshoe shell |
+| `stl/Chamber.stl` | Corona chamber insert |
+| `stl/Cylinder.stl` | Plain cylinder insert |
+| `params.json` | Every parameter for this build |
+| `stats.json` | Sizes, volumes and watertight flags, measured |
+| `renders/` | Grey, clear-acrylic and tissue-fit renders |
+
+Coordinates are in mm: X = width, Y = leg ends (−) to apex (+), Z = up.
+The sealing rim lies at Z = 0.
+
+## Rebuild
+
+Needs Blender 5.x. Nothing else.
+
+```bash
+blender -b -y two_part_cup.blend -P scripts/vacuum_cup.py
+blender -b -y two_part_cup.blend -P scripts/vacuum_cup.py -- --stl out/
+```
+
+Or open `two_part_cup.blend`, press **N** in the 3D view and use the
+**Vacuum Cup** tab. The scripts are embedded in the file and auto-run.

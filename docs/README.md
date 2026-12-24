@@ -46,6 +46,13 @@ Built with Qt on Raspberry Pi 4 with a 50-inch HDMI display and modern **libgpio
 
 The current cup is **cup_020** — design files in [`hardware/cup/v6/`](../hardware/cup/v6/). It is **one piece**: a clear Tritan shell with the silicone seal lip and the two vent flaps molded on, and **two ports**. The pictures below are sliced from the real cup_020 model, so the shapes and sizes are true.
 
+> **Also in development: the two-part cup, [`hardware/cup/v7/`](../hardware/cup/v7/).**
+> A separate shell and an *interchangeable* clitoral insert (plain cylinder or
+> corona chamber), instead of one moulded piece. It adds a rim height curve and a
+> measured seal-gap check, but it has no ports, vents or silicone seal yet, so
+> cup_020 below remains the current cup.
+> Design repo: <https://github.com/morrisraybrooks/VacuumCup_Design>
+
 ![A-Contour cup_020 footprint on the body](images/cup020-footprint.svg)
 
 ### Problems with Traditional Dome Cups
