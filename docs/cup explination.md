@@ -1,6 +1,9 @@
 # Vacuum Cup Explanation
 
-*Updated 2026-11-16 for the current design, **cup_020**. Design files: [`hardware/cup/v6/`](../hardware/cup/v6/).
+*Updated 2026-12-23 for the current design, the **two-part cup**. Design files:
+[`hardware/cup/v7/`](../hardware/cup/v7/), design repo
+<https://github.com/morrisraybrooks/VacuumCup_Design>.
+The one-piece cup_020 it replaces is kept in [`hardware/cup/v6/`](../hardware/cup/v6/).
 The pictures are sliced from the real cup_020 model.*
 
 ## Overview
@@ -9,7 +12,7 @@ The vacuum cup is called the **A-Contour**. It is purpose-built for vulva anatom
 
 It is **one piece** (clear Tritan shell, silicone seal lip and vent flaps molded on) with **two ports**.
 
-![A-Contour cup_020 footprint on the body](images/cup020-footprint.svg)
+![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
 
 ## Problems with Traditional Dome Cups
 
@@ -45,9 +48,9 @@ It is **one piece** (clear Tritan shell, silicone seal lip and vent flaps molded
 - **Where**: between the legs, with no plastic over it
 - **Function**: no vacuum here – the urethra and vaginal opening stay out of the suction, fluids drain out, and an insertable toy can be used
 
-![Side cut through the middle of cup_020](images/cup020-side-cut.svg)
+![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
 
-![Cuts across the legs and across the apex](images/cup020-cross-cuts.svg)
+![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
 
 ## Physical Specifications (cup_020)
 

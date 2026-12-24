@@ -8,15 +8,15 @@ This replaces [`v6`](../v6/) (cup_020) as the cup design. v6 is kept as the
 reference for the three things v7 does not have yet: two ports, the vent flaps
 and the moulded silicone seal lip.
 
-![Hero render](renders/render_hero.png)
+![The two-part cup in clear acrylic, with the corona insert](renders/clear_corona/1_hero.png)
 
 | Top | Side | Underside |
 |---|---|---|
-| ![Top](renders/render_top.png) | ![Side](renders/render_side.png) | ![Underside](renders/render_under.png) |
+| ![Top](renders/clear_corona/4_top.png) | ![Side](renders/clear_corona/5_side.png) | ![Underside](renders/clear_corona/6_underside.png) |
 
-| Clear acrylic | Section | Corona insert |
+| Three-quarter | Section | Cut across the legs |
 |---|---|---|
-| ![Clear](renders/render_clear.png) | ![Section](renders/render_section.png) | ![Glans](renders/render_glans.png) |
+| ![Three-quarter](renders/clear_corona/2_three_q.png) | ![Section](renders/clear_corona/8_section.png) | ![Across the legs](renders/clear_corona/9_across_legs.png) |
 
 Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
@@ -47,6 +47,7 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 | Corona | 38 mm at the ring, 30 mm shaft, ridge at 0.22 of the height |
 | Watertight | Shell, Cylinder and Chamber all pass, 0 non-manifold edges |
 | Leg zone air volume | 330.2 cm³, both legs connected |
+| Open channel | 15.5 mm wide at the middle, 32.4 mm at the rear mouth |
 | Corona chamber interior | 30.2 cm³ |
 | Plain cylinder interior | 16.0 cm³ |
 
@@ -98,3 +99,39 @@ blender -b -y two_part_cup.blend -P scripts/vacuum_cup.py -- --stl out/
 
 Or open `two_part_cup.blend`, press **N** in the 3D view and use the
 **Vacuum Cup** tab. The scripts are embedded in the file and auto-run.
+
+
+## Renders
+
+Clear acrylic, Cycles, the same nine views of each insert, so the two can be
+compared directly. This is what interchangeable means in practice: the same
+shell, the same bore, seat and collar, a different clitoral part.
+
+| | Corona chamber | Plain cylinder |
+|---|---|---|
+| Hero | ![](renders/clear_corona/1_hero.png) | ![](renders/clear_cylinder/1_hero.png) |
+| Side | ![](renders/clear_corona/5_side.png) | ![](renders/clear_cylinder/5_side.png) |
+| Section | ![](renders/clear_corona/8_section.png) | ![](renders/clear_cylinder/8_section.png) |
+
+The rest of the views — three-quarter, rear, top, underside, cutaway and a cut
+across the legs — are in `renders/clear_corona/` and `renders/clear_cylinder/`.
+
+## Drawings
+
+`docs/images/cup-v7-*.svg` in this repo are sliced from `stl/Shell.stl`,
+`stl/Chamber.stl` and `stl/LegCavity.stl` by
+`docs/images/make_diagrams/cup_figs_v7.py`, so they match the model exactly
+rather than being drawn by hand.
+
+`stl/LegCavity.stl` is **not a part**: it is the leg zone's air as a solid (the
+filled outer shape less the shell, cut off at the skin plane). It is what the
+330.2 cm³ figure is measured from, and what the coloured air regions in the
+drawings are sliced from. Blender writes it with the script in `scripts/`.
+
+## Known bug fixed here
+
+`stl/Cylinder.stl` was published as an **empty 84-byte file**. A hidden object
+cannot be selected for export, and clearing only `hide_set()` leaves
+`hide_viewport` set, so the exporter wrote nothing and said nothing. The sidebar
+export in `scripts/vacuum_cup_panel.py` now clears both and warns if a written
+file comes out under 1 KB.

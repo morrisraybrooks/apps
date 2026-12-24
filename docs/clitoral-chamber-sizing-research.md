@@ -1,7 +1,11 @@
 # Clitoral Chamber Sizing – Anatomy Research & Design Basis
 
 *Compiled 2026-11-14 for the A-Contour cup redesign (hardware/cup/v6, `cup_sdf.py` / Blender "Cup" sidebar).
-Updated 2026-11-16 for the current design, **cup_020**.*
+Updated 2026-12-23: the current design is the **two-part cup**'s corona insert
+(`hardware/cup/v7`), which carries the cup_020 shape below over to a separate,
+interchangeable part — shaft **30 mm**, corona **38 mm**, **75.8 mm** tall,
+**30.2 cm³** inside, with a smooth sulcus and no sharp edge anywhere on it.
+A **plain cylinder** insert, 30 mm by 61.8 mm, interchanges with it.*
 
 ## Current design – cup_020 (glans + shaft)
 

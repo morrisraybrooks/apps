@@ -53,9 +53,17 @@ It is **two parts**: a horseshoe **shell** that seals on the labia majora, and a
 Both parts share one bore, seat and collar, so the clitoral part can be swapped
 without remaking the shell. Two separate vacuum zones, as before.
 
-| Hero | Corona insert | Clear |
-|---|---|---|
-| ![Two-part cup](../hardware/cup/v7/renders/render_hero.png) | ![Corona insert](../hardware/cup/v7/renders/render_glans.png) | ![Clear](../hardware/cup/v7/renders/render_clear.png) |
+![Two-part cup, clear](../hardware/cup/v7/renders/clear_hero.png)
+
+Every drawing below is sliced from the real `Shell.stl`, `Chamber.stl` and
+`LegCavity.stl` (the leg zone's air as a solid), so the shapes, the sizes and the
+coloured air regions are the model's, not drawn by hand.
+
+![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
+
+![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
+
+![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
 
 ### Physical specifications (two-part cup)
 
@@ -67,7 +75,9 @@ without remaking the shell. Two separate vacuum zones, as before.
 | Clitoral insert — plain cylinder | 30.0 × 30.0 × 61.8 mm, 16.0 cm³ inside | straight tube, domed top |
 | Shell wall | 3.5 mm | |
 | Bore / seat | 25.4 mm outside, 20.0 mm clear bore | identical on both inserts, so they interchange |
-| Rear gap between leg tips | 47.6 mm (1.88 in) | at 11° leg swing |
+| Open channel, rear mouth | 32.4 mm clear | measured off the model at the skin |
+| Open channel, at the middle | 15.5 mm clear | narrows to about 10 mm near the apex |
+| Gap between the swept leg bands | 47.6 mm | at 11° leg swing. This is the build report's "rear gap": it is band to band and ignores the bulge at the leg tips, so the real opening is the 32.4 mm above |
 | Watertight | Shell, cylinder and chamber all pass | 0 non-manifold edges, checked every build |
 
 ### Two things it adds
@@ -283,7 +293,7 @@ The vacuum controller now includes advanced **Automated Orgasm Patterns** that p
 ### **Why Active Engorgement Matters**
 > Commercial air-pulse toys rely on natural arousal (5-15 minutes) to engorge the clitoris. The A-Contour's sustained vacuum actively induces clitoral erection in 15-30 seconds, significantly reducing time to orgasm.
 
-See [docs/AUTOMATED_ORGASM_PATTERNS.md](docs/AUTOMATED_ORGASM_PATTERNS.md) for detailed technical specifications.
+See [AUTOMATED_ORGASM_PATTERNS.md](AUTOMATED_ORGASM_PATTERNS.md) for detailed technical specifications.
 
 ## 🔧 Current Build Status
 

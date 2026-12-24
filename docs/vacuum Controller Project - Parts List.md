@@ -57,7 +57,12 @@ Pin numbers are BCM GPIO; the full pin table is in the [README](README.md#gpio-p
 - Luer connectors for the two cup ports (ISO 80369-7)
 
 ## Cup
-- **A-Contour cup_020** — design files in [`hardware/cup/v6/`](../hardware/cup/v6/)
+- **Two-part cup** — design files in [`hardware/cup/v7/`](../hardware/cup/v7/).
+  A shell plus an interchangeable clitoral insert. **Neither zone is ported yet**
+  (see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md)), so the barbs,
+  filters and tubing below are specified but have nothing on the cup to attach to.
+  The one-piece cup_020 it replaces, which does have both ports, is in
+  [`hardware/cup/v6/`](../hardware/cup/v6/)
   - One piece: clear Tritan shell (`shell.stl`) with the platinum-cure silicone seal lip, hood ridge and two vent flaps molded on (`seal.stl`)
   - Two ports: leg chamber (SOL1/SOL2 line) and clitoral chamber (SOL4/SOL5 line)
   - Make with SLA in a skin-contact-rated resin, or molded Tritan — **not FDM** (see [cup safety](cup-cleaning-and-entrapment-safety.md))

@@ -1,7 +1,8 @@
 # System Drawings
 
-Pictures of the whole V-Contour system and the A-Contour cup (cup_020).
-The cup pictures are sliced from the real cup_020 model, so the shapes and sizes are true.
+Pictures of the whole V-Contour system and the current two-part cup.
+The cup pictures are sliced from the real Shell.stl and Chamber.stl, so the shapes
+and sizes are true. The older cup_020 drawings are further down.
 To redraw them, run the scripts in [`images/make_diagrams/`](images/make_diagrams/).
 
 ## 1. Whole system
@@ -28,15 +29,15 @@ SOL3 vents the tank.
 
 ## 3. The cup from above
 
-![A-Contour cup_020 footprint](images/cup020-footprint.svg)
+![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
 
 ## 4. Side cut through the middle
 
-![cup_020 side cut](images/cup020-side-cut.svg)
+![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
 
 ## 5. Cuts across the cup
 
-![cup_020 cross cuts](images/cup020-cross-cuts.svg)
+![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
 
 <details>
 <summary>Old ASCII drawing (kept for reference)</summary>
