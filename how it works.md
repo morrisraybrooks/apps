@@ -107,15 +107,15 @@ hardware yet (see section 14).
 
 The cup is now the **two-part cup**: a horseshoe shell that seals on the labia
 majora, plus an interchangeable clitoral insert through a bore at the apex.
-Design files: `hardware/cup/v7/`, built in Blender from `scripts/vacuum_cup.py`.
+Design files: `hardware/cup/`, built in Blender from `scripts/vacuum_cup.py`.
 Design repo: <https://github.com/morrisraybrooks/VacuumCup_Design>.
 
 **It has no ports yet**, so it holds no vacuum as it stands — see
-`hardware/cup/v7/PORTS.md`.
+`hardware/cup/PORTS.md`.
 
 The previous one-piece cup, cup_020, has been removed from the repository. What
 it did about ports, vent flaps and the moulded silicone seal is recorded in
-`hardware/cup/v7/PORTS.md` and in `docs/cup-cleaning-and-entrapment-safety.md`.
+`hardware/cup/PORTS.md` and in `docs/cup-cleaning-and-entrapment-safety.md`.
 **Some numbers in the table below are still cup_020's** and are marked where they
 are known to differ.
 More detail: `docs/cup explination.md`, `docs/cup-cleaning-and-entrapment-safety.md`.

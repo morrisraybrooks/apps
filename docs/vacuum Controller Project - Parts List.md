@@ -57,9 +57,9 @@ Pin numbers are BCM GPIO; the full pin table is in the [README](README.md#gpio-p
 - Luer connectors for the two cup ports (ISO 80369-7)
 
 ## Cup
-- **Two-part cup** — design files in [`hardware/cup/v7/`](../hardware/cup/v7/).
+- **Two-part cup** — design files in [`hardware/cup/`](../hardware/cup/).
   A shell plus an interchangeable clitoral insert. **Neither zone is ported yet**
-  (see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md)), so the barbs,
+  (see [`hardware/cup/PORTS.md`](../hardware/cup/PORTS.md)), so the barbs,
   filters and tubing below are specified but have nothing on the cup to attach to.
   The one-piece cup_020 it replaces has been removed from the repository; its
   port sizes live on in that PORTS.md

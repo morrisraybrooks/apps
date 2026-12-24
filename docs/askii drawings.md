@@ -29,15 +29,15 @@ SOL3 vents the tank.
 
 ## 3. The cup from above
 
-![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
+![Two-part cup — footprint on the body](images/cup-footprint.svg)
 
 ## 4. Side cut through the middle
 
-![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
+![Side cuts: along a leg, and on the middle line](images/cup-side-cut.svg)
 
 ## 5. Cuts across the cup
 
-![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
+![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
 
 <details>
 <summary>Old ASCII drawing (kept for reference)</summary>

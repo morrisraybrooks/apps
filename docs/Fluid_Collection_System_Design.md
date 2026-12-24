@@ -383,5 +383,5 @@ The funnel collar integration has **zero impact** on the V-Contour vacuum system
 - `docs/explanation.md` - Complete system documentation
 
 ### Hardware Models
-- `hardware/cup/a_contour_cup.py` - Parametric cup model (includes CHANNEL_WIDTH = 29mm)
+- `hardware/cup/scripts/vacuum_cup.py` - the cup model (the old a_contour_cup.py has been removed)
 

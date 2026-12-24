@@ -1,7 +1,7 @@
 # Vacuum Cup Explanation
 
 *Updated 2026-12-23 for the current design, the **two-part cup**. Design files:
-[`hardware/cup/v7/`](../hardware/cup/v7/), design repo
+[`hardware/cup/`](../hardware/cup/), design repo
 <https://github.com/morrisraybrooks/VacuumCup_Design>.
 The one-piece cup_020 it replaces has been removed from the repository.
 The pictures are sliced from the real cup_020 model.*
@@ -12,7 +12,7 @@ The vacuum cup is called the **A-Contour**. It is purpose-built for vulva anatom
 
 It is **one piece** (clear Tritan shell, silicone seal lip and vent flaps molded on) with **two ports**.
 
-![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
+![Two-part cup — footprint on the body](images/cup-footprint.svg)
 
 ## Problems with Traditional Dome Cups
 
@@ -48,9 +48,9 @@ It is **one piece** (clear Tritan shell, silicone seal lip and vent flaps molded
 - **Where**: between the legs, with no plastic over it
 - **Function**: no vacuum here – the urethra and vaginal opening stay out of the suction, fluids drain out, and an insertable toy can be used
 
-![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
+![Side cuts: along a leg, and on the middle line](images/cup-side-cut.svg)
 
-![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
+![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
 
 ## Physical Specifications (cup_020)
 
@@ -106,6 +106,6 @@ The AVL sensor monitors the leg-chamber pressure. If pressure rises above an adj
 
 ## Related Files
 
-- `hardware/cup/v7/` – STL meshes, parameters, build scripts, drawings, renders
-- `hardware/cup/v7/scripts/vacuum_cup.py` – the model that generates the cup
+- `hardware/cup/` – STL meshes, parameters, build scripts, drawings, renders
+- `hardware/cup/scripts/vacuum_cup.py` – the model that generates the cup
 - `docs/images/make_diagrams/` – scripts that draw the pictures in these docs

@@ -1,6 +1,6 @@
-"""Labelled two-part cup figures, sliced from the real STL meshes.
+"""Labelled cup figures, sliced from the real STL meshes.
 
-Draws cup-v7-footprint.svg, cup-v7-side-cut.svg and cup-v7-cross-cuts.svg.
+Draws cup-footprint.svg, cup-side-cut.svg and cup-cross-cuts.svg.
 Every outline comes from Shell.stl and Chamber.stl, so the shapes and sizes
 are the model's, not drawn by hand.
 
@@ -248,7 +248,7 @@ def top_view():
     tips = [p for p in fs]
     rear = min(bx[0][1] + 0.5, 0)
     f.scalebar(R, 900)
-    f.save("cup-v7-footprint.svg")
+    f.save("cup-footprint.svg")
 
 
 # =====================================================================
@@ -327,7 +327,7 @@ def side_view():
     for z, lab in ((0.0, "along the leg, x = %.0f mm" % LEG_X), (DZ, "on the middle line, x = 0")):
         a, b = f.P(-42, z - 6)
         f.text(a, b + 12, [lab], 26, C["skinline"])
-    f.save("cup-v7-side-cut.svg")
+    f.save("cup-side-cut.svg")
 
 
 # =====================================================================
@@ -390,7 +390,7 @@ def cross_view():
     f.legend(f.P(176, 0)[0], f.H - 230, [((C["leg"], C["legfill"]), "leg vacuum zone"),
                              ((C["clit"], C["clitfill"]), "clitoral vacuum zone"),
                              ((C["chan"], C["chanfill"]), "open channel, no vacuum")])
-    f.save("cup-v7-cross-cuts.svg")
+    f.save("cup-cross-cuts.svg")
 
 
 top_view()

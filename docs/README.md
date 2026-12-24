@@ -45,7 +45,7 @@ Built with Qt on Raspberry Pi 4 with a 50-inch HDMI display and modern **libgpio
 ## 🔺 A-Contour Cup Design
 
 The current cup is the **two-part cup** — design files in
-[`hardware/cup/v7/`](../hardware/cup/v7/), design repo
+[`hardware/cup/`](../hardware/cup/), design repo
 <https://github.com/morrisraybrooks/VacuumCup_Design>.
 
 It is **two parts**: a horseshoe **shell** that seals on the labia majora, and an
@@ -53,17 +53,17 @@ It is **two parts**: a horseshoe **shell** that seals on the labia majora, and a
 Both parts share one bore, seat and collar, so the clitoral part can be swapped
 without remaking the shell. Two separate vacuum zones, as before.
 
-![Two-part cup, clear](../hardware/cup/v7/renders/clear_hero.png)
+![Two-part cup, clear](../hardware/cup/renders/clear_hero.png)
 
 Every drawing below is sliced from the real `Shell.stl`, `Chamber.stl` and
 `LegCavity.stl` (the leg zone's air as a solid), so the shapes, the sizes and the
 coloured air regions are the model's, not drawn by hand.
 
-![Two-part cup — footprint on the body](images/cup-v7-footprint.svg)
+![Two-part cup — footprint on the body](images/cup-footprint.svg)
 
-![Side cuts: along a leg, and on the middle line](images/cup-v7-side-cut.svg)
+![Side cuts: along a leg, and on the middle line](images/cup-side-cut.svg)
 
-![Cuts across the legs and through the insert](images/cup-v7-cross-cuts.svg)
+![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
 
 ### Physical specifications (two-part cup)
 
@@ -98,11 +98,11 @@ coloured air regions are the model's, not drawn by hand.
 ### Still outstanding
 
 **Neither zone has a port yet**, so the two-part cup holds no vacuum as it
-stands — see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md) for the
+stands — see [`hardware/cup/PORTS.md`](../hardware/cup/PORTS.md) for the
 lumen and barb sizes it has to meet. It also has no vent flaps and no silicone
 seal lip; the rim is rigid. The retired one-piece cup_020 had all three; it has
 been removed from the repository, so what it did is recorded in
-[`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md) and in
+[`hardware/cup/PORTS.md`](../hardware/cup/PORTS.md) and in
 [cup cleaning & entrapment safety](cup-cleaning-and-entrapment-safety.md).
 
 ### Problems with Traditional Dome Cups

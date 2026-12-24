@@ -1,4 +1,4 @@
-# Two-Part Cup — v7 — current cup design
+# The Cup — two parts: shell + interchangeable clitoral insert
 
 A horseshoe **shell** that seals on the labia majora, and an **interchangeable
 clitoral insert** that drops through a bore at the front apex. Two separate
@@ -119,9 +119,9 @@ across the legs — are in `renders/clear_corona/` and `renders/clear_cylinder/`
 
 ## Drawings
 
-`docs/images/cup-v7-*.svg` in this repo are sliced from `stl/Shell.stl`,
+`docs/images/cup-*.svg` in this repo are sliced from `stl/Shell.stl`,
 `stl/Chamber.stl` and `stl/LegCavity.stl` by
-`docs/images/make_diagrams/cup_figs_v7.py`, so they match the model exactly
+`docs/images/make_diagrams/cup_figs.py`, so they match the model exactly
 rather than being drawn by hand.
 
 `stl/LegCavity.stl` is **not a part**: it is the leg zone's air as a solid (the
