@@ -19,6 +19,21 @@ What they were is recorded in [`PORTS.md`](PORTS.md).
 |---|---|---|
 | ![Three-quarter](renders/clear_corona/2_three_q.png) | ![Section](renders/clear_corona/8_section.png) | ![Across the legs](renders/clear_corona/9_across_legs.png) |
 
+## On the body
+
+![The cup in clear acrylic, standing on the anatomy](renders/on_anatomy/clear_on_anatomy.png)
+
+| Shell on its own | Tilted |
+|---|---|
+| ![Shell only](renders/on_anatomy/clear_shell_only.png) | ![Tilted](renders/on_anatomy/clear_on_anatomy_tilt.png) |
+
+The anatomy is a textured plane in the scene at the skin plane, so the acrylic
+really refracts it. Scale 5.20 px/mm, set by laying the cup's 124 mm
+apex-to-tip length between the clitoral glans and the posterior commissure.
+Flat measured overlays, and the size ladder that fixed that scale, are in
+[`overlays/`](overlays/). The background illustration is watermarked
+*3D Anatomy Studio* and is not our artwork; it is design reference.
+
 Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
 ## What is different from the old one-piece cup

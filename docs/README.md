@@ -65,6 +65,33 @@ coloured air regions are the model's, not drawn by hand.
 
 ![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
 
+### Where it sits on the body
+
+The cup rendered in clear acrylic standing on an anatomy illustration. The
+picture is a textured plane in the scene at the skin plane, not a backdrop
+pasted on afterwards, so the acrylic genuinely refracts it — the tissue bends
+where it passes under the rim, through 3.5 mm of wall at IOR 1.49.
+
+![The cup in clear acrylic, standing on the anatomy](images/cup-on-anatomy.png)
+
+Scale is 5.20 px/mm, fixed by laying the cup's own 124 mm apex-to-tip length
+between the clitoral glans and the posterior commissure. The flat overlay below
+shows the same fit measured: leg centres 76 mm apart, and the 15.5 mm open
+channel running clear of the urethra and the vaginal opening.
+
+![The cup's footprint measured against the anatomy](images/cup-fit-outline.jpg)
+
+This shows the cup's parts landing where they are meant to. It does not prove
+the cup fits a person: the illustration is a teaching drawing and is not to
+scale with itself. One tape measure across the labia majora, and from the glans
+to the vaginal opening, replaces the assumption. The background illustration is
+watermarked *3D Anatomy Studio* and is not our artwork; it is used here as
+design reference.
+
+More angles, the shell on its own, and the size ladder that fixed the scale are
+in [`hardware/cup/renders/on_anatomy/`](../hardware/cup/renders/on_anatomy/) and
+[`hardware/cup/overlays/`](../hardware/cup/overlays/).
+
 ### Physical specifications (two-part cup)
 
 | Parameter | Value | Notes |
