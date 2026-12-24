@@ -7,8 +7,12 @@ out of either zone, so nothing here holds vacuum yet.
 This note records what has to be added and the numbers it has to meet, so
 the work does not start from a blank sheet. The figures are taken from the
 controller's own specification in the `apps` repo, not invented here:
-`docs/Plan.md`, `docs/check-list.md`,
-`docs/cup-cleaning-and-entrapment-safety.md`.
+`docs/cup-cleaning-and-entrapment-safety.md` and `docs/API_REFERENCE.md`.
+
+> The pre-build task lists these figures were first drawn from
+> (`docs/Plan.md`, `docs/check-list.md`, `docs/task-list.md`) were written
+> before the cup existed and have been removed. They are still in the git
+> history if the reasoning behind a number is ever needed.
 
 ## The two zones
 
@@ -23,7 +27,8 @@ volumes do not share air; the ports must not reconnect them.
 
 ## Target numbers
 
-From `docs/Plan.md`:
+Carried over from the retired pre-build task list (`docs/Plan.md`, now only in
+the git history):
 
 | | Primary (leg zone) | Auxiliary (clitoral zone) |
 |---|---|---|
@@ -78,9 +83,10 @@ Three ways out, none free:
    (port at the glans tip, sleeved through the leg chamber's air). Proven in
    that design, but it means a tube crossing the other zone.
 
-The old one-piece cup's own notes are no longer in the repository; the numbers
-below were taken from them and from `docs/Plan.md` in the `apps`
-repo describes the two-port arrangement that already works.
+The old one-piece cup's own notes are no longer in the repository. The numbers
+below were taken from them and from the pre-build task lists, which described
+the two-port arrangement that already worked. Both are now in the git history
+only.
 
 ## Before any of it
 
