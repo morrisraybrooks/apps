@@ -92,6 +92,10 @@ More angles, the shell on its own, and the size ladder that fixed the scale are
 in [`hardware/cup/renders/on_anatomy/`](../hardware/cup/renders/on_anatomy/) and
 [`hardware/cup/overlays/`](../hardware/cup/overlays/).
 
+Where the shape came from — the concept art, the closed design that was
+abandoned, and the commercial pumps it had to beat — is in
+[design-history.md](design-history.md).
+
 ### Physical specifications (two-part cup)
 
 | Parameter | Value | Notes |

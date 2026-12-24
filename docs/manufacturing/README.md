@@ -1,5 +1,17 @@
 # Manufacturing Documentation - Vacuum Cup Assembly
 
+> **Out of date (2026-12-24).** The technical drawing and exploded view that
+> this file described were for a much earlier cup — a 22 mm domed cylinder with
+> a diaphragm — two designs before the one that now exists. They have been
+> removed; they are in the git history.
+>
+> The cup that exists is the **two-part cup**: a horseshoe shell plus an
+> interchangeable clitoral insert. Its real geometry, measured off the meshes,
+> is in [`hardware/cup/`](../../hardware/cup/) and
+> [`docs/cup explination.md`](../cup%20explination.md). **No manufacturing
+> drawing has been made for it yet**, and it cannot go to a manufacturer until
+> it has ports — see [`PORTS.md`](../../hardware/cup/PORTS.md).
+
 ## Overview
 Complete manufacturing documentation for the vacuum cup component of the medical device vacuum controller system. Designed for vulva stimulation with anti-detachment monitoring capabilities.
 

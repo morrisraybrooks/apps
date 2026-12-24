@@ -1,3 +1,6 @@
+# How a vulva pump cup works on the body
+
+*Background research. General physiology, not specific to this cup — for the built cup see [cup explination.md](cup%20explination.md).*
 
 Of course. Here is a detailed research-based explanation of how a pussy pump cup works on the body when used.
 
