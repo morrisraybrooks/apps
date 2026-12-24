@@ -1,13 +1,12 @@
-# Two-Part Cup — v7
+# Two-Part Cup — v7 — current cup design
 
-The two-part line: a horseshoe **shell** that seals on the labia majora, and an
-**interchangeable clitoral insert** that drops through a bore at the front apex.
-Two separate vacuum zones, each with its own port.
+A horseshoe **shell** that seals on the labia majora, and an **interchangeable
+clitoral insert** that drops through a bore at the front apex. Two separate
+vacuum zones.
 
-This is **not** a replacement for [`v6`](../v6/), which is one piece with the
-silicone seal and vent flaps moulded on. v6 is further along on sealing and
-safety. v7 is the two-part architecture, where the clitoral part can be swapped
-without remaking the shell.
+This replaces [`v6`](../v6/) (cup_020) as the cup design. v6 is kept as the
+reference for the three things v7 does not have yet: two ports, the vent flaps
+and the moulded silicone seal lip.
 
 ![Hero render](renders/render_hero.png)
 
@@ -21,7 +20,7 @@ without remaking the shell.
 
 Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
-## What is different from v6
+## What is different from cup_020
 
 - **Two parts, not one.** The shell and the clitoral insert are separate solids.
 - **Interchangeable inserts.** Both are built every time and share one bore,
@@ -47,8 +46,13 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 | Bore / seat | 25.4 mm outside, 20.0 mm clear bore |
 | Corona | 38 mm at the ring, 30 mm shaft, ridge at 0.22 of the height |
 | Watertight | Shell, Cylinder and Chamber all pass, 0 non-manifold edges |
+| Leg zone air volume | 330.2 cm³, both legs connected |
+| Corona chamber interior | 30.2 cm³ |
+| Plain cylinder interior | 16.0 cm³ |
 
-## Known gaps — v7 is behind v6 here
+## Outstanding work
+
+Carried over from cup_020 and not yet done here:
 
 - **No ports yet.** Both zones need a port and a hose. Nothing is modelled, so
   the cup holds no vacuum at all as it stands. See **[`PORTS.md`](PORTS.md)**
@@ -57,7 +61,7 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
   attached to it fights that.
 - **No vents or flaps.**
 - **No silicone seal.** Rigid rim only; v6 has a moulded silicone lip.
-- **No skin-safety edge check** of the kind v6 carries.
+- **No skin-safety edge check** of the kind cup_020 carries.
 - **Seal gap is poor at the default flat rim**: mean 1.83 mm, worst 6.23 mm,
   with the rim off the tissue along 72% of its length. The rim height curve
   brings that to mean 0.71 mm and 28% but is left at zero by default.

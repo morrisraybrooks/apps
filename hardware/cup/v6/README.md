@@ -1,5 +1,9 @@
 # A-Contour Cup — v6 (design cup_020)
 
+> **Superseded by the two-part cup in [`../v7/`](../v7/).** cup_020 is kept
+> as the reference for the things v7 does not have yet: two ports, the vent
+> flaps and the moulded silicone seal lip.
+
 The updated A-Contour dual-chamber cup. The original cup files in `hardware/cup/` are kept as they were.
 
 ![Hero render](renders/render_hero.png)

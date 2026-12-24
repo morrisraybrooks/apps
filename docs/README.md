@@ -44,14 +44,64 @@ Built with Qt on Raspberry Pi 4 with a 50-inch HDMI display and modern **libgpio
 
 ## 🔺 A-Contour Cup Design
 
-The current cup is **cup_020** — design files in [`hardware/cup/v6/`](../hardware/cup/v6/). It is **one piece**: a clear Tritan shell with the silicone seal lip and the two vent flaps molded on, and **two ports**. The pictures below are sliced from the real cup_020 model, so the shapes and sizes are true.
+The current cup is the **two-part cup** — design files in
+[`hardware/cup/v7/`](../hardware/cup/v7/), design repo
+<https://github.com/morrisraybrooks/VacuumCup_Design>.
 
-> **Also in development: the two-part cup, [`hardware/cup/v7/`](../hardware/cup/v7/).**
-> A separate shell and an *interchangeable* clitoral insert (plain cylinder or
-> corona chamber), instead of one moulded piece. It adds a rim height curve and a
-> measured seal-gap check, but it has no ports, vents or silicone seal yet, so
-> cup_020 below remains the current cup.
-> Design repo: <https://github.com/morrisraybrooks/VacuumCup_Design>
+It is **two parts**: a horseshoe **shell** that seals on the labia majora, and an
+**interchangeable clitoral insert** that drops through a bore at the front apex.
+Both parts share one bore, seat and collar, so the clitoral part can be swapped
+without remaking the shell. Two separate vacuum zones, as before.
+
+| Hero | Corona insert | Clear |
+|---|---|---|
+| ![Two-part cup](../hardware/cup/v7/renders/render_hero.png) | ![Corona insert](../hardware/cup/v7/renders/render_glans.png) | ![Clear](../hardware/cup/v7/renders/render_clear.png) |
+
+### Physical specifications (two-part cup)
+
+| Parameter | Value | Notes |
+|---|---|---|
+| Shell | 120.2 × 147.4 × 55.8 mm | 4.73 × 5.80 × 2.20 in |
+| Leg zone air volume | 330.2 cm³ | both legs connected around the arch |
+| Clitoral insert — corona chamber | 38.0 × 38.0 × 75.8 mm, 30.2 cm³ inside | glans form: shaft, sulcus, corona ring, tapered tip |
+| Clitoral insert — plain cylinder | 30.0 × 30.0 × 61.8 mm, 16.0 cm³ inside | straight tube, domed top |
+| Shell wall | 3.5 mm | |
+| Bore / seat | 25.4 mm outside, 20.0 mm clear bore | identical on both inserts, so they interchange |
+| Rear gap between leg tips | 47.6 mm (1.88 in) | at 11° leg swing |
+| Watertight | Shell, cylinder and chamber all pass | 0 non-manifold edges, checked every build |
+
+### Two things it adds
+
+- **Rim height curve.** The sealing rim no longer has to lie in a flat plane; it
+  can drop at the rear and rise at the apex to follow the body.
+- **A measured seal check.** `anatomy.py` builds a soft-tissue reference and the
+  Blender sidebar reports the gap under the rim on every rebuild:
+
+  | Rim | Mean gap | Worst | Off the tissue |
+  |---|---|---|---|
+  | Flat | 1.83 mm | 6.23 mm | 72% of its length |
+  | Curved to fit | 0.71 mm | 3.74 mm | 28% |
+
+  The tissue reference dimensions are assumptions, not measurements, so treat
+  this as a way to compare one rim against another rather than an absolute.
+
+### Still outstanding
+
+**Neither zone has a port yet**, so the two-part cup holds no vacuum as it
+stands — see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md) for the
+lumen and barb sizes it has to meet. It also has no vent flaps and no silicone
+seal lip; the rim is rigid. cup_020 below has all three and is kept as the
+reference for how they were done.
+
+---
+
+## Previous cup — cup_020 (one piece)
+
+Design files in [`hardware/cup/v6/`](../hardware/cup/v6/). **One piece**: a clear
+Tritan shell with the silicone seal lip and the two vent flaps molded on, and
+**two ports**. The pictures below are sliced from the real cup_020 model, so the
+shapes and sizes are true. Kept as the reference for ports, vents and the
+silicone seal.
 
 ![A-Contour cup_020 footprint on the body](images/cup020-footprint.svg)
 
