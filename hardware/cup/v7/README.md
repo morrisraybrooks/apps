@@ -50,7 +50,11 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
 ## Known gaps — v7 is behind v6 here
 
-- **No ports yet.** Both zones need a port and a hose. Not modelled.
+- **No ports yet.** Both zones need a port and a hose. Nothing is modelled, so
+  the cup holds no vacuum at all as it stands. See **[`PORTS.md`](PORTS.md)**
+  for the sizes it has to meet and the candidate positions — including the
+  awkward one, that the clitoral insert is meant to slide and turn and a hose
+  attached to it fights that.
 - **No vents or flaps.**
 - **No silicone seal.** Rigid rim only; v6 has a moulded silicone lip.
 - **No skin-safety edge check** of the kind v6 carries.
@@ -71,6 +75,7 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 | `stl/Shell.stl` | Horseshoe shell |
 | `stl/Chamber.stl` | Corona chamber insert |
 | `stl/Cylinder.stl` | Plain cylinder insert |
+| `PORTS.md` | What the two vacuum ports need, and where they could go |
 | `params.json` | Every parameter for this build |
 | `stats.json` | Sizes, volumes and watertight flags, measured |
 | `renders/` | Grey, clear-acrylic and tissue-fit renders |
