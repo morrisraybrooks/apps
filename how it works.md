@@ -116,28 +116,39 @@ Design repo: <https://github.com/morrisraybrooks/VacuumCup_Design>.
 The previous one-piece cup, cup_020, has been removed from the repository. What
 it did about ports, vent flaps and the moulded silicone seal is recorded in
 `hardware/cup/PORTS.md` and in `docs/cup-cleaning-and-entrapment-safety.md`.
-**Some numbers in the table below are still cup_020's** and are marked where they
-are known to differ.
 More detail: `docs/cup explination.md`, `docs/cup-cleaning-and-entrapment-safety.md`.
+
+Every number below is measured off the real meshes in `hardware/cup/stl/`.
 
 | Part | What it is | Numbers |
 |---|---|---|
-| Shell | One piece, clear Tritan, 2.0 mm wall | 93.5 × 128.5 × 79.6 mm overall |
-| Seal lip | Platinum-cure silicone molded onto the shell | — |
-| **Leg chamber** (outer, "A" legs) | Holds the cup on, engorges the labia | 204.1 cm³; target 30–50 mmHg |
-| **Clitoral chamber** (inner) | Glans-and-shaft shaped tube, leans 15° toward the pubic bone | 34.3 cm³, about 70 mm deep; shaft 27 mm wide, corona 33 mm, head 26 mm |
-| Hood retractor ridge | Soft 1.5 mm silicone ridge that holds the clitoral hood back | — |
-| **Open channel** | Between the legs, no plastic over it, no vacuum | — |
-| Ports | 2 Luer ports: one leg port (right leg), one clitoral port (glans tip) | ISO 80369-7 |
-| Manual vents | 2 silicone flaps (left leg, side of glans head), work with no power | — |
-| Pressure rating | Cup max 100 mmHg; controller cap 75 mmHg; shell bench-tested empty to 200 mmHg | — |
+| **Shell** | Horseshoe, open to the rear, seals on the labia majora | **120.16 × 147.4 × 55.84 mm** overall; 3.5 mm wall, 6 mm over the top; 99.5 cm³ of material |
+| **Leg zone** (the air in the two legs) | Holds the cup on, engorges the labia | **330.2 cm³**; leg centres 76 mm apart; target 30–50 mmHg |
+| **Clitoral insert** — `Chamber` | Glans form: shaft, sulcus, corona ring, tapered tip | 38 × 38 × 75.75 mm; **30.2 cm³** inside |
+| **Clitoral insert** — `Cylinder` | Plain tube, domed top. Interchanges with the above | 30 × 30 × 61.75 mm; **16.0 cm³** inside |
+| Bore, seat and collar | Shared by both inserts, so swapping is a lift-out | bore 25.4 mm, collar 27 mm, corona ring 38 mm |
+| **Open channel** | Between the legs, no plastic over it, no vacuum | 15.5 mm clear at the middle; 32.4 mm at the rear mouth; 10.2 mm at its narrowest |
+| Rim seal gap | Against the `anatomy.py` tissue model | mean 1.83 mm, worst 6.23 mm |
+| Ports | **None yet — the cup holds no vacuum as it stands** | see `hardware/cup/PORTS.md` |
+| Manual vents | **None yet.** Deferred deliberately | — |
+| Seal lip | **None yet.** The rim is rigid as modelled | — |
+| Pressure rating | Cup max 100 mmHg; controller cap 75 mmHg; bench-test the empty shell to 200 mmHg, never on skin | — |
+
+Each mesh is checked watertight, with zero non-manifold edges, on every build.
 
 **Important cup facts for review:**
+- **Two parts, two vacuum zones.** The shell and the clitoral insert are separate
+  solids and need a port each. Neither exists yet.
 - There is **no sensor tap on the cup**. Each pressure sensor tees into its tube **at the controller**, so the
   sensors read the line pressure, not the exact pressure at the skin. Tube length and diameter add lag and
   smoothing.
-- The corona (33 mm) is wider than the shaft (27 mm), an **undercut**. Tissue drawn in can swell past it.
-  Both chambers must be vented, and the swelling allowed to go down, before the cup is removed (entrapment risk).
+- The corona ring (38 mm) is wider than the collar (27 mm), an **undercut**, and a
+  deeper one than cup_020's 33/27. Tissue drawn in can swell past it. Both zones
+  must be vented, and the swelling allowed to go down, before the cup is removed
+  (entrapment risk). The plain `Cylinder` insert has **no undercut at all** and is
+  the safer choice for a first or a long session.
+- Pulling the insert out of the shell is **not** a release: the tissue is held by
+  the insert, not by the shell.
 - Must be made by SLA in skin-safe resin or molded Tritan, **not FDM** (FDM layers trap bacteria).
 
 ---

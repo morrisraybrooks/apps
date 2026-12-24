@@ -1,9 +1,13 @@
 # System Drawings
 
-Pictures of the whole V-Contour system and the current two-part cup.
-The cup pictures are sliced from the real Shell.stl and Chamber.stl, so the shapes
-and sizes are true. The older cup_020 drawings are further down.
-To redraw them, run the scripts in [`images/make_diagrams/`](images/make_diagrams/).
+Pictures of the whole V-Contour system and the cup as built: the **two-part cup**.
+The cup pictures are sliced from the real `Shell.stl`, `Chamber.stl` and
+`LegCavity.stl`, so the shapes, the sizes and the coloured air regions are the
+model's own, not drawn by hand. To redraw them, run the scripts in
+[`images/make_diagrams/`](images/make_diagrams/).
+
+The one-piece cup_020 this replaces has been removed from the repository, and
+its drawings with it.
 
 ## 1. Whole system
 
@@ -38,6 +42,21 @@ SOL3 vents the tank.
 ## 5. Cuts across the cup
 
 ![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
+
+## 6. The cup on the body
+
+![The cup in clear acrylic, standing on the anatomy](images/cup-on-anatomy.png)
+
+Rendered in clear acrylic standing on an anatomy illustration, so the tissue is
+seen through the cup. The flat measured version, with the leg centres and the
+open channel marked, is below.
+
+![The cup's footprint measured against the anatomy](images/cup-fit-outline.jpg)
+
+The background illustration is watermarked *3D Anatomy Studio* and is not our
+artwork; it is used as design reference. See
+[the main docs page](README.md#where-it-sits-on-the-body) for what this does and
+does not show.
 
 <details>
 <summary>Old ASCII drawing (kept for reference)</summary>

@@ -74,10 +74,10 @@ Material care (general material knowledge – confirm with the specific grade's 
 - **Platinum-cure silicone (seal):** can be boiled 3–5 min or washed with mild soap; oil-based lubricants degrade silicone (also an FDA labeling item).
 
 ### Cleaning procedure (for the user manual)
-1. Vent (lift both flap tabs), remove, disconnect tubing at the Luer ports. The cup is one piece – do not try to separate the seal.
+1. Vent **both zones** and wait for the swelling to go down, then remove and disconnect the tubing at the ports. **Then** lift the clitoral insert out of the shell: the two-part cup comes apart into shell and insert, which is what makes it cleanable. Do not pull the insert while the cup is still on the body — that is not a release, because the tissue is held by the insert, not by the shell. *(The vent flaps and the ports this step assumes do not exist on the model yet — see `hardware/cup/PORTS.md`.)*
 2. Rinse warm water → mild unscented soap, soft brush into every chamber and along the pathway.
 3. Flush each port bore with a syringe of soapy water, then clean water.
-4. Wash the whole piece; lift each vent flap and rinse under it. Use a method safe for **both** materials (Tritan shell + silicone): warm soapy water, or top-rack dishwasher if the Tritan grade allows. Do not boil (the shell is not rated for it).
+4. Wash both parts separately; lift each vent flap and rinse under it. Use a method safe for **both** materials (Tritan shell + silicone): warm soapy water, or top-rack dishwasher if the Tritan grade allows. Do not boil (the shell is not rated for it).
 5. Air-dry fully, open side down. Inspect for residue, cracks or crazing before each use.
 
 ---

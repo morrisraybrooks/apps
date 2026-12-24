@@ -1,111 +1,172 @@
 # Vacuum Cup Explanation
 
-*Updated 2026-12-23 for the current design, the **two-part cup**. Design files:
-[`hardware/cup/`](../hardware/cup/), design repo
-<https://github.com/morrisraybrooks/VacuumCup_Design>.
-The one-piece cup_020 it replaces has been removed from the repository.
-The pictures are sliced from the real cup_020 model.*
+*Rewritten 2026-12-24 for the cup as it is actually built: the **two-part cup**.
+Every number below is measured off the real meshes in
+[`hardware/cup/stl/`](../hardware/cup/stl/), not drawn by hand. Design repo:
+<https://github.com/morrisraybrooks/VacuumCup_Design>. The one-piece cup_020
+this replaces has been removed; what it had that this does not yet is listed
+under "Not built yet" at the bottom.*
 
 ## Overview
 
-The vacuum cup is called the **A-Contour**. It is purpose-built for vulva anatomy and has **two separate vacuum chambers** plus an **open channel**, so it can do what dome cups and air-pulse toys can't: hold steady vacuum to engorge the vulva and clitoris, and pulse the clitoris, at the same time and independently.
+The cup is the **A-Contour**. It is built for vulva anatomy, and it is **two
+separate parts**:
 
-It is **one piece** (clear Tritan shell, silicone seal lip and vent flaps molded on) with **two ports**.
+1. A horseshoe **shell** that seals on the labia majora, with the gap facing
+   rearward.
+2. An **interchangeable clitoral insert** that drops through a bore at the
+   front apex.
+
+Each part is its own vacuum zone, so the cup can hold steady vacuum to engorge
+the vulva and work the clitoris independently at the same time — which a dome
+cup or an air-pulse toy cannot do.
+
+Because the shell is a horseshoe rather than a closed dome, the urethra, the
+vaginal opening and the perineum are left **completely uncovered**.
 
 ![Two-part cup — footprint on the body](images/cup-footprint.svg)
 
-## Problems with Traditional Dome Cups
+## Why not a dome cup
 
-- Generic dome shape doesn't match vulva anatomy
-- Single chamber cannot provide both attachment AND targeted stimulation
-- Closed design traps fluids (urine, vaginal secretions, ejaculate) inside
-- No access to urethra or vaginal opening for simultaneous play
-- Uniform suction cannot replicate localized oral stimulation sensations
+- A generic dome does not match vulva anatomy.
+- One chamber cannot both hold the cup on **and** target the clitoris.
+- A closed design traps urine, secretions and ejaculate inside.
+- A closed design blocks the urethra and the vaginal opening.
+- Uniform suction cannot localise the way a mouth does.
 
-## The A-Contour Solution: Two Chambers + Open Channel
+## The three zones
 
-### Leg Chamber (outer, blue)
-- **Where**: the two legs of the "A", which join over the top of the clitoral chamber
-- **Function**: holds the cup on (anti-detachment) + steady vacuum that engorges the labia
-- **Pressure**: 30–50 mmHg (4–6.7 kPa) steady – never above the controller's 75 mmHg cap
-- **Valves**: SOL1 (vacuum) / SOL2 (vent); **AVL sensor** on this line, ADC channel 0
-- **Port**: one leg port on top of the right leg pulls both legs
-- **Manual vent**: silicone flap on top of the left leg
+### Leg zone (outer, blue)
 
-### Clitoral Chamber (inner, orange)
-- **Shape**: a glans + shaft. Shaft **27 mm wide × 44 mm long**, corona **33 mm**, head 26 mm – about **70 mm (2.75") deep**, 34.3 cm³. The head and corona stand up out through the shell.
-- **Lean**: 15° toward the pubic bone
-- **Hood retractor ridge**: soft 1.5 mm silicone ridge on the apex side of the mouth holds the hood back from above (nothing goes under the hood)
-- **Pressure**: 0–75 mmHg (0–10 kPa) – controller hard cap 75 mmHg
-- **Valves**: SOL4 (vacuum) / SOL5 (vent); clitoral sensor on this line, ADC channel 2
-- **Two modes**:
-  - **Steady vacuum** – engorges the clitoris
-  - **Air pulses** – rapid oscillation (5–13 Hz) for stimulation
-- **Port**: at the glans tip
-- **Manual vent**: silicone flap on the side of the glans head
+The air inside the two legs of the horseshoe, which join over the top of the
+bore.
 
-### Open Channel (green)
-- **Where**: between the legs, with no plastic over it
-- **Function**: no vacuum here – the urethra and vaginal opening stay out of the suction, fluids drain out, and an insertable toy can be used
+| | |
+|---|---|
+| Air volume | **330.2 cm³** (measured from `LegCavity.stl`) |
+| Leg centres | **76 mm** apart |
+| Job | holds the cup on, and engorges the labia |
+| Pressure | 30–50 mmHg steady, never past the controller's 75 mmHg cap |
+| Valves | SOL1 vacuum / SOL2 vent; AVL sensor, ADC channel 0 |
+
+### Clitoral zone (inner, orange)
+
+Whichever insert is fitted. Both share one bore, one seat and one collar, so
+swapping is a lift-out, not a rebuild.
+
+| Insert | Outside | Interior air | Material |
+|---|---|---|---|
+| `Chamber` — glans form: shaft, sulcus, corona ring, tapered tip | 38 × 38 × 75.75 mm | **30.2 cm³** | 20.3 cm³ |
+| `Cylinder` — plain tube, domed top | 30 × 30 × 61.75 mm | **16.0 cm³** | 12.8 cm³ |
+
+Bore **25.4 mm**, collar 27 mm, corona ring 38 mm.
+
+| | |
+|---|---|
+| Pressure | 0–75 mmHg, controller hard cap 75 mmHg |
+| Valves | SOL4 vacuum / SOL5 vent; clitoral sensor, ADC channel 2 |
+| Modes | steady vacuum to engorge, or air pulses at 5–13 Hz |
+
+### Open channel (green)
+
+The gap between the legs, with no plastic over it at all.
+
+| | |
+|---|---|
+| Clear width, middle | **15.5 mm** |
+| Rear mouth | **32.4 mm** |
+| Narrowest, near the apex | **10.2 mm** |
+| Rear gap, band to band | 47.6 mm |
+
+No vacuum here. The urethra and the vaginal opening stay out of the suction,
+fluid drains straight out, and an insertable toy can be used while the cup is
+running.
+
+> The two rear figures measure different things. **47.6 mm** is band-to-band
+> between the swept leg paths and ignores the tip bulge; **32.4 mm** is the
+> real opening measured on a slice through the mesh.
 
 ![Side cuts: along a leg, and on the middle line](images/cup-side-cut.svg)
 
 ![Cuts across the legs and through the insert](images/cup-cross-cuts.svg)
 
-## Physical Specifications (cup_020)
+## Where it sits on the body
+
+![The cup in clear acrylic, standing on the anatomy](images/cup-on-anatomy.png)
+
+The bore sits over the clitoral glans, the legs run down the labial folds
+outside the vestibular bulbs, and the open channel runs clear of the urethra
+and the vaginal opening. More in the [main docs page](README.md#where-it-sits-on-the-body).
+
+## Physical specifications
 
 | Parameter | Value | Notes |
-|-----------|-------|-------|
-| Overall size | 93.5 × 128.5 × 79.6 mm | width × length × height |
-| Shell wall | 2.0 mm | |
-| Leg chamber | 204.1 cm³ | legs connected |
-| Clitoral chamber | 34.3 cm³ | ~70 mm deep |
-| Ports | 2 | Luer |
-| Manual vents | 2 silicone flaps | no power needed |
-| Pressure rating | Max 100 mmHg (13.3 kPa) – controller hard cap 75 mmHg; shell bench-tested empty to 200 mmHg, never on skin | Deep vacuum damages tissue |
+|---|---|---|
+| Shell, outside | **120.16 × 147.4 × 55.84 mm** | width × length × height |
+| Shell wall | 3.5 mm | 6 mm over the top |
+| Shell material | 99.5 cm³ | |
+| Leg zone air | 330.2 cm³ | |
+| Clitoral insert | 30.2 cm³ (corona) or 16.0 cm³ (plain) | interchangeable |
+| Rim seal gap | mean 1.83 mm, worst 6.23 mm | against the `anatomy.py` tissue model |
+| Ports | **none yet** | see [`PORTS.md`](../hardware/cup/PORTS.md) |
+| Pressure rating | 100 mmHg absolute max; bench-test the empty shell to 200 mmHg, never on skin | deep vacuum damages tissue |
+
+Every mesh is checked watertight with zero non-manifold edges on each build.
 
 ## Materials
 
-- **Shell**: Clear Tritan copolyester – see-through for placement
-- **Seal lip, hood ridge, vent flaps**: Platinum-cure silicone, molded onto the shell
-- **Compliance targets**: ISO 10993 biocompatible materials, ISO 80369-7 Luer connections
+- **Shell and inserts**: clear acrylic in the renders. For a real one, medical
+  polycarbonate or Tritan copolyester — see-through matters for placement.
+- **Compliance targets**: ISO 10993 biocompatible materials, ISO 80369-7 Luer
+  connections.
 
-## Port Configuration
+## Key differentiator: active engorgement
 
-- **Leg port**: SOL1 / SOL2 line. The AVL pressure sensor tees into this tube **at the controller** – there is no separate sensor tap on the cup.
-- **Clitoral port**: SOL4 / SOL5 line, with the clitoral pressure sensor teed in at the controller.
+Commercial air-pulse toys (Womanizer, Satisfyer, LELO) only give an oscillating
+pressure wave. The A-Contour can hold **sustained vacuum for engorgement**:
 
-![Vacuum plumbing](images/vacuum-plumbing.svg)
+1. Engorge the clitoris *before* stimulation starts.
+2. Keep it engorged throughout, from the leg zone.
+3. Reach orgasm faster from full erection.
+4. Expose more of the clitoris's nerve endings.
+5. Work regardless of the user's starting arousal.
 
-## Key Differentiator: Active Engorgement
+## Open-channel benefits
 
-Unlike commercial air-pulse toys (Womanizer, Satisfyer, LELO) that only provide oscillating pressure waves, the A-Contour can create **sustained vacuum for tissue engorgement**. This allows:
+1. Insertable toys usable while vacuum is on.
+2. Urethral play possible during vacuum.
+3. Lubrication, urine and ejaculate drain out instead of into the vacuum lines.
+4. The hoses stay dry, so cleanup is easy.
 
-1. **Faster arousal**: Engorge the clitoris BEFORE beginning stimulation
-2. **Maintained engorgement**: Sustained leg-chamber vacuum keeps tissue engorged throughout
-3. **Faster orgasm**: Optimal clitoral erection from the start
-4. **Enhanced sensitivity**: Engorged tissue exposes more of its ~8,000 nerve endings
-5. **Consistent response**: Does not rely on the user's natural arousal state
+## Anti-detachment
 
-## Open-Channel Benefits
-
-1. **Vaginal access**: insertable toys can be used while vacuum is active
-2. **Urethral access**: sounding or catheter play is possible during vacuum
-3. **Hygiene / drainage**: lubrication, urine and squirting exit through the channel instead of the vacuum lines
-4. **Easy cleanup**: hoses stay dry
-
-## Anti-Detachment System
-
-The AVL sensor monitors the leg-chamber pressure. If pressure rises above an adjustable threshold (the cup is starting to come loose), the system opens SOL1 to pull more vacuum – never above the 75 mmHg cap.
+The AVL sensor watches leg-zone pressure. If it rises — the cup is working
+loose — the controller opens SOL1 for more vacuum, never past 75 mmHg.
 
 ## Safety
 
-- **Undercut**: the corona (33 mm) is wider than the shaft (27 mm). Before removing, vent **both** chambers (lift the flaps), wait for the swelling to go down, never pull off under vacuum.
-- **Deep chamber**: how far tissue is drawn in depends on vacuum and time – start low and short.
-- See [cup cleaning & entrapment safety](cup-cleaning-and-entrapment-safety.md) and [clitoral chamber sizing research](clitoral-chamber-sizing-research.md).
+- **Undercut.** The corona ring (38 mm) is wider than the collar (27 mm). Vent
+  **both** zones before removing, let the swelling go down, and never pull the
+  cup off under vacuum.
+- **Depth.** How far tissue is drawn in depends on vacuum and time. Start low
+  and short.
+- See [cup cleaning & entrapment safety](cup-cleaning-and-entrapment-safety.md)
+  and [clitoral chamber sizing research](clitoral-chamber-sizing-research.md).
 
-## Related Files
+## Not built yet
 
-- `hardware/cup/` – STL meshes, parameters, build scripts, drawings, renders
-- `hardware/cup/scripts/vacuum_cup.py` – the model that generates the cup
-- `docs/images/make_diagrams/` – scripts that draw the pictures in these docs
+Three things the old cup_020 had on paper and this one does not have in the
+model. The first is the blocker: **without ports the cup holds no vacuum at
+all.**
+
+1. **Two ports**, one per zone. Specified in [`PORTS.md`](../hardware/cup/PORTS.md).
+2. **Manual vent flaps.** Deferred deliberately.
+3. **A moulded silicone seal lip.** The rim is rigid as modelled, which is why
+   the measured seal gap reaches 6.23 mm at its worst.
+
+## Related files
+
+- [`hardware/cup/`](../hardware/cup/) — meshes, parameters, scripts, renders, overlays
+- `hardware/cup/scripts/vacuum_cup.py` — the model that builds the cup
+- `hardware/cup/scripts/anatomy.py` — the soft-tissue reference the seal gap is measured against
+- `docs/images/make_diagrams/` — the scripts that draw the diagrams above
