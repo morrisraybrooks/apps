@@ -1,6 +1,6 @@
 # vacuum Controller Project - Parts List
 
-*Updated 2026-11-16 to match the code (3 pressure sensors, 5 valves, TENS, body sensors) and the cup_020 design.
+*Updated 2026-12-23 to match the code (3 pressure sensors, 5 valves, TENS, body sensors) and the two-part cup.
 Pin numbers are BCM GPIO; the full pin table is in the [README](README.md#gpio-pin-assignments).*
 
 ## Microcontroller
@@ -61,8 +61,8 @@ Pin numbers are BCM GPIO; the full pin table is in the [README](README.md#gpio-p
   A shell plus an interchangeable clitoral insert. **Neither zone is ported yet**
   (see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md)), so the barbs,
   filters and tubing below are specified but have nothing on the cup to attach to.
-  The one-piece cup_020 it replaces, which does have both ports, is in
-  [`hardware/cup/v6/`](../hardware/cup/v6/)
+  The one-piece cup_020 it replaces has been removed from the repository; its
+  port sizes live on in that PORTS.md
   - One piece: clear Tritan shell (`shell.stl`) with the platinum-cure silicone seal lip, hood ridge and two vent flaps molded on (`seal.stl`)
   - Two ports: leg chamber (SOL1/SOL2 line) and clitoral chamber (SOL4/SOL5 line)
   - Make with SLA in a skin-contact-rated resin, or molded Tritan — **not FDM** (see [cup safety](cup-cleaning-and-entrapment-safety.md))

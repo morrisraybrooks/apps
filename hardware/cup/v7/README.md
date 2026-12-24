@@ -4,9 +4,10 @@ A horseshoe **shell** that seals on the labia majora, and an **interchangeable
 clitoral insert** that drops through a bore at the front apex. Two separate
 vacuum zones.
 
-This replaces [`v6`](../v6/) (cup_020) as the cup design. v6 is kept as the
-reference for the three things v7 does not have yet: two ports, the vent flaps
-and the moulded silicone seal lip.
+This is **the** cup design. It replaces the one-piece cup_020 (the old `v6`),
+which has been removed from the repository. Three things cup_020 had and this
+one does not yet: two ports, the vent flaps and the moulded silicone seal lip.
+What they were is recorded in [`PORTS.md`](PORTS.md).
 
 ![The two-part cup in clear acrylic, with the corona insert](renders/clear_corona/1_hero.png)
 
@@ -20,7 +21,7 @@ and the moulded silicone seal lip.
 
 Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
-## What is different from cup_020
+## What is different from the old one-piece cup
 
 - **Two parts, not one.** The shell and the clitoral insert are separate solids.
 - **Interchangeable inserts.** Both are built every time and share one bore,
@@ -53,7 +54,7 @@ Design repository: **https://github.com/morrisraybrooks/VacuumCup_Design**
 
 ## Outstanding work
 
-Carried over from cup_020 and not yet done here:
+Things the old one-piece cup had that this one does not yet:
 
 - **No ports yet.** Both zones need a port and a hose. Nothing is modelled, so
   the cup holds no vacuum at all as it stands. See **[`PORTS.md`](PORTS.md)**
@@ -62,7 +63,7 @@ Carried over from cup_020 and not yet done here:
   attached to it fights that.
 - **No vents or flaps.**
 - **No silicone seal.** Rigid rim only; v6 has a moulded silicone lip.
-- **No skin-safety edge check** of the kind cup_020 carries.
+- **No skin-safety edge check** of the kind the old cup carried.
 - **Seal gap is poor at the default flat rim**: mean 1.83 mm, worst 6.23 mm,
   with the rim off the tissue along 72% of its length. The rim height curve
   brings that to mean 0.71 mm and 28% but is left at zero by default.

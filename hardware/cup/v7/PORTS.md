@@ -78,7 +78,8 @@ Three ways out, none free:
    (port at the glans tip, sleeved through the leg chamber's air). Proven in
    that design, but it means a tube crossing the other zone.
 
-v6 is the one to read first here: `hardware/cup/v6/README.md` in the `apps`
+The old one-piece cup's own notes are no longer in the repository; the numbers
+below were taken from them and from `docs/Plan.md` in the `apps`
 repo describes the two-port arrangement that already works.
 
 ## Before any of it

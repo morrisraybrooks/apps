@@ -100,20 +100,10 @@ coloured air regions are the model's, not drawn by hand.
 **Neither zone has a port yet**, so the two-part cup holds no vacuum as it
 stands — see [`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md) for the
 lumen and barb sizes it has to meet. It also has no vent flaps and no silicone
-seal lip; the rim is rigid. cup_020 below has all three and is kept as the
-reference for how they were done.
-
----
-
-## Previous cup — cup_020 (one piece)
-
-Design files in [`hardware/cup/v6/`](../hardware/cup/v6/). **One piece**: a clear
-Tritan shell with the silicone seal lip and the two vent flaps molded on, and
-**two ports**. The pictures below are sliced from the real cup_020 model, so the
-shapes and sizes are true. Kept as the reference for ports, vents and the
-silicone seal.
-
-![A-Contour cup_020 footprint on the body](images/cup020-footprint.svg)
+seal lip; the rim is rigid. The retired one-piece cup_020 had all three; it has
+been removed from the repository, so what it did is recorded in
+[`hardware/cup/v7/PORTS.md`](../hardware/cup/v7/PORTS.md) and in
+[cup cleaning & entrapment safety](cup-cleaning-and-entrapment-safety.md).
 
 ### Problems with Traditional Dome Cups
 
@@ -133,11 +123,11 @@ silicone seal.
 | **Clitoral chamber** (orange) | At the apex, shaped like a glans + shaft | SOL4 vacuum / SOL5 vent | Its own vacuum: steady to engorge the clitoris, **or** 5–13 Hz air pulses to stimulate it. |
 | **Open channel** (green) | Between the legs | none | No vacuum and no plastic over it. The urethra and vaginal opening stay out of the suction, and fluids drain out. |
 
-![Side cut through the middle of cup_020](images/cup020-side-cut.svg)
-
-The clitoral chamber is a **27 mm-wide shaft, 44 mm long**, with a **33 mm corona and glans head** that stands up out through the shell — about **70 mm (2.75") deep** in all. It leans 15° toward the pubic bone. A soft 1.5 mm silicone **hood retractor ridge** on the apex side of its mouth holds the hood back from above; nothing goes under the hood. The clitoral port is at the glans tip. The leg-chamber air wraps around the base of the shaft, so both legs share one port.
-
-![Cuts across the legs and across the apex of cup_020](images/cup020-cross-cuts.svg)
+The clitoral insert is a **30 mm shaft** with a **38 mm corona** above it, **75.8 mm**
+tall and **30.2 cm³** inside, swapped for a **plain 30 mm cylinder** when the corona
+is not wanted. It is a separate part passing through a 25.4 mm bore at the apex,
+so the leg air wraps right around its base. The hood retractor ridge the old
+one-piece cup carried has not been built on it yet.
 
 ### Open-Channel Design Benefits
 
@@ -149,28 +139,19 @@ The clitoral chamber is a **27 mm-wide shaft, 44 mm long**, with a **33 mm coron
 | **Vaginal Access** | Allows insertable toys (vibrators, dildos) during vacuum therapy |
 | **Easy Cleanup** | Vacuum hoses remain dry; only the cup needs cleaning |
 
-### Physical Specifications (cup_020)
-
-| Parameter | Value | Notes |
-|-----------|-------|-------|
-| Overall size | 93.5 × 128.5 × 79.6 mm | width × length × height |
-| Shell wall | 2.0 mm | clear Tritan |
-| Leg chamber | 204.1 cm³ | both legs connected |
-| Clitoral chamber | 34.3 cm³ | shaft 27 mm × 44 mm, corona 33 mm, head 26 mm, ~70 mm deep |
-| Ports | 2 (leg + clitoral) | Luer; pressure sensors tee in at the controller |
-| Manual vents | 2 silicone flaps (one per chamber) | lift = instant release, no power needed |
-| Edges | every skin-side edge rounded; passes the skin-safety check | 0 sharp / 0 thin points |
-| Pressure rating | Max 100 mmHg (13.3 kPa) – controller hard cap 75 mmHg; shell bench-tested empty to 200 mmHg, never on skin | Deep vacuum damages tissue |
-
 ### Materials
 
-- **Shell**: Clear Tritan copolyester — see-through for placement, good chemical resistance
-- **Seal lip, hood ridge and vent flaps**: Platinum-cure silicone, molded onto the shell (nothing comes apart)
+Not yet chosen for the two-part cup; these are the targets carried over.
+
+- **Shell and insert**: clear, so placement can be seen — the renders above are acrylic
+- **Seal lip**: platinum-cure silicone. **Not built yet**: the rim is rigid
 - **Compliance targets**: ISO 10993 biocompatible materials, ISO 80369-7 Luer connections
+- **Pressure**: controller hard cap 75 mmHg. The two-part cup has **not** been pressure tested, because it has no ports to test through
 
 ### Safety
 
-- **The corona is wider than the shaft (an undercut).** Before removing the cup, vent **both** chambers (lift the flap knobs), wait for the swelling to go down, and never pull it off under vacuum.
+- **The corona is wider than the shaft (an undercut)**, 38 mm over 30 mm. Before removing the cup, vent **both** zones, wait for the swelling to go down, and never pull it off under vacuum. **There is no manual vent on this cup yet**, so there is at present no way to do that without the controller. The **plain cylinder insert has no undercut** and is the safer of the two.
+- **Pulling the insert out of the shell is not a release.** The tissue is held by the insert, not by the shell.
 - **Deep chamber.** How far the clitoris is drawn in depends on vacuum **and time** — start low and short.
 - Details: [cup cleaning & entrapment safety](cup-cleaning-and-entrapment-safety.md) and [clitoral chamber sizing research](clitoral-chamber-sizing-research.md).
 

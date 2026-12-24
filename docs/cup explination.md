@@ -3,7 +3,7 @@
 *Updated 2026-12-23 for the current design, the **two-part cup**. Design files:
 [`hardware/cup/v7/`](../hardware/cup/v7/), design repo
 <https://github.com/morrisraybrooks/VacuumCup_Design>.
-The one-piece cup_020 it replaces is kept in [`hardware/cup/v6/`](../hardware/cup/v6/).
+The one-piece cup_020 it replaces has been removed from the repository.
 The pictures are sliced from the real cup_020 model.*
 
 ## Overview
@@ -106,6 +106,6 @@ The AVL sensor monitors the leg-chamber pressure. If pressure rises above an adj
 
 ## Related Files
 
-- `hardware/cup/v6/` – cup_020 STL meshes, Blender scene, parameters, build scripts, renders
-- `hardware/cup/v6/scripts/cup_sdf.py` – the model that generates the cup
+- `hardware/cup/v7/` – STL meshes, parameters, build scripts, drawings, renders
+- `hardware/cup/v7/scripts/vacuum_cup.py` – the model that generates the cup
 - `docs/images/make_diagrams/` – scripts that draw the pictures in these docs
