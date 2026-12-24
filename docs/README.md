@@ -67,10 +67,17 @@ coloured air regions are the model's, not drawn by hand.
 
 ### Where it sits on the body
 
-The cup rendered in clear acrylic standing on an anatomy illustration. The
-picture is a textured plane in the scene at the skin plane, not a backdrop
-pasted on afterwards, so the acrylic genuinely refracts it — the tissue bends
-where it passes under the rim, through 3.5 mm of wall at IOR 1.49.
+The cup rendered in acrylic standing on an anatomy illustration. The picture is
+a textured plane in the scene at the skin plane, not a backdrop pasted on
+afterwards, so the acrylic genuinely refracts it — the tissue bends where it
+passes under the rim, through 3.5 mm of wall at IOR 1.52.
+
+The glass is lightly tinted on purpose. Rendered perfectly clear, the cup was
+nearly invisible: a 3.5 mm wall and an empty gap transmit the same, so there
+were no edges to see. The tint is a volume absorption inside the solid, so how
+dark a region goes depends on how far light travels through it — the wall, the
+rim and every curved edge come out darker than the open middle. The outline is
+therefore the geometry's own, not a drawn-on edge.
 
 ![The cup in clear acrylic, standing on the anatomy](images/cup-on-anatomy.png)
 

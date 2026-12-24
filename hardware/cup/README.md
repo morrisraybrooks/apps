@@ -28,7 +28,8 @@ What they were is recorded in [`PORTS.md`](PORTS.md).
 | ![Shell only](renders/on_anatomy/clear_shell_only.png) | ![Tilted](renders/on_anatomy/clear_on_anatomy_tilt.png) |
 
 The anatomy is a textured plane in the scene at the skin plane, so the acrylic
-really refracts it. Scale 5.20 px/mm, set by laying the cup's 124 mm
+really refracts it. The glass is lightly tinted so that thickness reads: clear
+acrylic rendered against a picture has no visible edges at all. Scale 5.20 px/mm, set by laying the cup's 124 mm
 apex-to-tip length between the clitoral glans and the posterior commissure.
 Flat measured overlays, and the size ladder that fixed that scale, are in
 [`overlays/`](overlays/). The background illustration is watermarked
